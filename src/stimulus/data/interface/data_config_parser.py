@@ -161,8 +161,6 @@ def expand_transform_parameter_combinations(
 
     # Generate a transform for each index
     transforms = []
-    for i in range(max_length):
-        transforms.append(extract_transform_parameters_at_index(transform, i))
 
     return transforms
 
